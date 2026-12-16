@@ -4,10 +4,7 @@
 
 **Automating TLS/SSL protocols, Cipher Suites, and SCHANNEL configuration on Windows Server using IIS Crypto.**
 
-[![Windows Server](https://shields.io)](https://microsoft.com)
-[![IIS Crypto](https://shields.io)](https://nartac.com)
-[![PowerShell](https://shields.io)](https://microsoft.com)
-[![License: MIT](https://shields.io)](https://opensource.org)
+
 
 </div>
 
